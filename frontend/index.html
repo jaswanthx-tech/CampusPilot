@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusPilot — AI-Powered Campus Assistant</title>
+    <meta name="description" content="CampusPilot is an AI-powered personal campus assistant for college students. Study smarter with AI planning, RAG chat, document understanding, and diagnostic quizzes.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <div id="app-container">
+        <!-- Sidebar Navigation -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-brand" onclick="navigateTo('landing')">
+                <div class="brand-icon">
+                    <i data-lucide="sparkles"></i>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">CampusPilot</span>
+                    <span class="brand-tagline">AI Campus Assistant</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section-title">STUDY WORKSPACE</div>
+                <a class="nav-item active" data-page="agent" onclick="navigateTo('agent')">
+                    <i data-lucide="bot"></i>
+                    <span>Agent Mode</span>
+                    <span class="badge-featured">AI</span>
+                </a>
+                <a class="nav-item" data-page="dashboard" onclick="navigateTo('dashboard')">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a class="nav-item" data-page="chat" onclick="navigateTo('chat')">
+                    <i data-lucide="message-square"></i>
+                    <span>AI Chat (RAG)</span>
+                </a>
+                <a class="nav-item" data-page="documents" onclick="navigateTo('documents')">
+                    <i data-lucide="file-text"></i>
+                    <span>Documents</span>
+                    <span id="doc-badge" class="nav-badge">3</span>
+                </a>
+                <a class="nav-item" data-page="quiz" onclick="navigateTo('quiz')">
+                    <i data-lucide="check-square"></i>
+                    <span>Quiz Generator</span>
+                </a>
+                <a class="nav-item" data-page="planner" onclick="navigateTo('planner')">
+                    <i data-lucide="calendar"></i>
+                    <span>Study Planner</span>
+                </a>
+
+                <div class="nav-section-title">PERFORMANCE</div>
+                <a class="nav-item" data-page="analytics" onclick="navigateTo('analytics')">
+                    <i data-lucide="bar-chart-2"></i>
+                    <span>Analytics</span>
+                </a>
+                <a class="nav-item" data-page="settings" onclick="navigateTo('settings')">
+                    <i data-lucide="sliders"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-user">
+                <div class="user-avatar">AR</div>
+                <div class="user-info">
+                    <span class="user-name" id="sidebar-user-name">Alex Rivers</span>
+                    <span class="user-role" id="sidebar-user-role">Computer Science</span>
+                </div>
+                <div class="status-indicator online"></div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main id="main-content" class="main-content">
+            <!-- Dynamic Page Views will be rendered here by app.js -->
+        </main>
+    </div>
+
+    <!-- Modals Container -->
+    <div id="modal-container"></div>
+
+    <!-- Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>
