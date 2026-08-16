@@ -4,7 +4,7 @@
 
 **CampusPilot** is a full-stack AI-powered personal campus assistant built for college students. It processes uploaded syllabi, lecture notes, and course PDFs using a RAG (Retrieval-Augmented Generation) pipeline and provides an autonomous **AI Agent Mode** that converts a single high-level study goal — like *"I have a Data Structures quiz tomorrow and only 2 hours"* — into a complete, time-blocked study plan, diagnostic quiz, weak-area analysis, and targeted revision recommendations.
 
-Built for **Hacker House Goa 2026**.
+Built to help college students study smarter, plan effectively, and prepare with AI.
 
 ---
 
@@ -264,7 +264,7 @@ CampusPilot/
 
 ## 👤 Team
 
-Built by **jaswanthx-tech** for Hacker House Goa 2026.
+Built by **jaswanthx-tech**.
 
 ---
 
